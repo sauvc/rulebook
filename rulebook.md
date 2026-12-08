@@ -1,6 +1,6 @@
 title: The Singapore AUV Challenge 2027 Rulebook
-version: "2027.4.1"
-last_updated_date: 23 November 2026
+version: "2027.5.1"
+last_updated_date: 8 December 2026
 year: 2027
 ---
 
@@ -55,6 +55,7 @@ Changes since the 2025 rulebook:
 - **Surfacing Square bonus.** Surfacing inside the new Surfacing Square, without touching it, earns 20 extra points. See [Surfacing Square Bonus](#surfacing-square-bonus).
 - **Kill switch.** It must be the same kill switch shown in the video. See [Safety](#safety).
 - **Changes after the video.** Teams may keep improving their AUV, but must bring substantially the same vehicle to the competition. See [Video Submission](#video-submission).
+- **Thicker flares.** The red, yellow and blue flares are now ~2.6cm in diameter, up from ~1.6cm. See [Communication & Localization](#communication--localization).
 
 ## Scoring at a glance
 
@@ -312,9 +313,9 @@ Points would be awarded as follows.
 
 | Prop | Description |
 |:--|:--|
-| Red Flare | 80cm tall, ~1.6cm in diameter, and <span class="indicate-red">red</span> in colour. |
-| Yellow Flare | 80cm tall, ~1.6cm in diameter, and <span class="indicate-yellow">yellow</span> in colour. |
-| Blue Flare | 80cm tall, ~1.6cm in diameter, and <span class="indicate-blue">blue</span> in colour. |
+| Red Flare | 80cm tall, ~2.6cm in diameter, and <span class="indicate-red">red</span> in colour. |
+| Yellow Flare | 80cm tall, ~2.6cm in diameter, and <span class="indicate-yellow">yellow</span> in colour. |
+| Blue Flare | 80cm tall, ~2.6cm in diameter, and <span class="indicate-blue">blue</span> in colour. |
 | Golf Ball | A standard golf ball resting on top of each flare. |
 
 ![Side view diagram of the red, yellow and blue flares, each about 80cm tall with a golf ball on top](img/flares-2024.jpg)
@@ -336,7 +337,7 @@ If the AUV touches any side of the square while surfacing, or surfaces outside i
 |:--|:--|
 | Surfacing Square | 200×200cm PVC pipe frame floating on the water surface, held in place by a line. Blue markers hang about 30cm below the frame to make it visible from underwater. |
 
-![Diagram of the Surfacing Square: a 200cm × 200cm frame floating on the water surface, with blue markers hanging about 30cm below it](img/surfacing-square-2027.png)
+![Diagram of the Surfacing Square: a 200cm × 200cm frame floating on the water surface, with blue markers hanging about 30cm below it](img/surfacing-square-2027.jpg)
 <p class="image-caption">Top & side views of the Surfacing Square (not to scale).</p>
 
 ### Aborting
