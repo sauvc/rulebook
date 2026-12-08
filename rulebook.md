@@ -55,7 +55,6 @@ Changes since the 2025 rulebook:
 - **Surfacing Square bonus.** Surfacing inside the new Surfacing Square, without touching it, earns 20 extra points. See [Surfacing Square Bonus](#surfacing-square-bonus).
 - **Kill switch.** It must be the same kill switch shown in the video. See [Safety](#safety).
 - **Changes after the video.** Teams may keep improving their AUV, but must bring substantially the same vehicle to the competition. See [Video Submission](#video-submission).
-- **Thicker flares.** The red, yellow and blue flares are now ~2.6cm in diameter, up from ~1.6cm. See [Communication & Localization](#communication--localization).
 
 ## Scoring at a glance
 
