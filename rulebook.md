@@ -1,5 +1,5 @@
 title: The Singapore AUV Challenge 2027 Rulebook
-version: "2027.5.1"
+version: "2027.6.1"
 last_updated_date: 8 December 2026
 year: 2027
 ---
@@ -159,7 +159,9 @@ The organizing committee reserves the right to publish the video submissions aft
 
 The challenge will be held in an olympic sized swimming pool (50m × 25m). Divers will be in the pool during the games.
 
-![Diagram of the 50m × 25m pool. Three qualification arenas, each with a starting point and a qualification gate, run along a 10m strip at one end. In the 28m main arena: the 8m × 2m target zone with one blue and three red drums, a band where the red, yellow and blue flares are placed, the navigation gate line about 12m from the starting zone side, a 4m to 8m zone for the orange flare, the 140cm starting zone, and the 200cm Surfacing Square next to the qualification gates. The side view shows the pool floor sloping from 1.28m deep at the qualification gate to 2m deep in the main arena.](img/arena-2027.png)
+Positions and distances in the arena are indicative and will be set at the venue. None of the diagrams in this rulebook are to scale.
+
+![Diagram of the 50m × 25m pool. Three qualification arenas, each with a starting point and a qualification gate, run along a 10m strip at one end. In the 28m main arena: the 8m × 2m target zone with one blue and three red drums, a band where the red, yellow and blue flares are placed, the navigation gate line about 12m from the starting zone side, a 4m to 8m zone for the orange flare, the 140cm starting zone, and the 200cm Surfacing Square next to the qualification gates. The side view shows the pool floor sloping from 1.28m deep at the end wall to 2m deep in the main arena.](img/arena-2027.png)
 <p class="image-caption" id="fig-arena">Top & side views of the Arena (not to scale).</p>
 
 ![Underwater view of the arena in 2017 with an AUV swimming near a gate](img/arena-2017.jpg)
@@ -258,7 +260,7 @@ Points will be awarded as follows.
 |:--|:--|
 | Drum | 60cm in diameter and 30cm in depth. |
 | Ball | 3.5-4.5cm in diameter and weighs no more than 200g in air. Provided by teams. |
-| Drum Pinger | [RJE International Pinger Model No. ULB-362B/45 kHz](http://www.rjeint.com/wp-content/uploads/2017/01/ULB-362-ULB-362PL-Manual.pdf). |
+| Drum Pinger | [RJE International Pinger Model No. ULB-362B/45 kHz](http://www.rjeint.com/wp-content/uploads/2017/01/ULB-362-ULB-362PL-Manual.pdf), attached to the drum. Its exact position is not disclosed. |
 
 ![Underwater photo of the drums in the target zone in 2017](img/drums-2017.jpg)
 <p class="image-caption">Picture of the target zone and drums from the 2017 Competition.</p>
@@ -604,6 +606,7 @@ The size and weight bonuses are added to the score of every attempt.
 - Any "underwater" communication equipment on the AUV is considered a part of the AUV.
 - The "top-side" communication equipment _MUST fit_ within the dimensions of the starting zone and weigh no more than 42 kg in air.
 - Any "top-side" communication equipment must stay within the starting zone. It may be submerged in the water, and can have **a single tether** to the surface.
+- Any "top-side" communication equipment touching the bottom of the pool incurs the same penalty as the AUV.
 - Any "top-side" communication equipment submerged in the water, must not leak and pollute the pool.
 - Any "top-side" communication equipment must be removed at the end of the game.
 
